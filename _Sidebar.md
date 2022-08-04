@@ -5,5 +5,5 @@
 
 [[Settings File]]
 
-* [[Excludions]]
+* [[Exclusions]]
 * [[Notifications]]
