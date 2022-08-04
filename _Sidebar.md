@@ -1,7 +1,7 @@
 [[Home]]
 
-*[[Installation]]
-*[[Arguments]]
+* [[Installation]]
+* [[Arguments]]
 
 [[Settings File]]
 
