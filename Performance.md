@@ -18,3 +18,5 @@ Each month I run File Verification against the files to ensure they have not bee
 | 102,738,620,416 | 9,939 | 10,336,917 | 570 | 180,294,435 |
 | 10,177,970,176 | 3,169 | 3,211,729 | 59 | 171,785,886 |
 | 6,526,386,176 | 2,628 | 2,483,404 | 38 | 173,168,812 |
+
+In the above table, File Verification is run using 12 threads.
