@@ -13,16 +13,14 @@ The hard drives are in a DAS (direct attached storage) unit connected via USB 3.
 
 Each month I run File Verification against the files to ensure they have not been changed. The results below are from the monthly run:
 
-| Size (bytes) | Files | Avg. File Size | Time (seconds) | Avg. Read Speed (bytes) |
-| --------- | ------| -------------- | --------- | --------------- |
-| 102,738,620,416 | 9,939 | 10,336,917 | 570 | 180,294,435 |
-| 10,177,970,176 | 3,169 | 3,211,729 | 59 | 171,785,886 |
-| 6,526,386,176 | 2,628 | 2,483,404 | 38 | 173,168,812 |
+| Size (bytes) | Files | Avg. File Size | Time (seconds) |
+| --------- | ------| -------------- | --------- |
+| 102,738,620,416 | 9,939 | 10,336,917 | 570 |
+| 10,177,970,176 | 3,169 | 3,211,729 | 59 |
+| 6,526,386,176 | 2,628 | 2,483,404 | 38 |
 
 In the above table, File Verification is run using 12 threads.
 
-The above average read speed is deceiving. While the runs are executed, the true read speed (as seen in the Windows Task Manager) is about 300-350 MB/s from the mirrored hard drives.
+While the runs are executed, the true read speed (as seen in the Windows Task Manager) is about 300-350 MB/s from the mirrored hard drives. For larger files, such as videos, the read speed can range from 375-410 MB/s.
 
-For larger files, such as videos, the actual read speed can range from 375-410 MB/s.
-
-In the above chart I took the total size in bytes and divided by the time. The time includes the time for generating the list of folders and files, computing the hash for each file, comparing with the stored hash, and then check for missing files.
+In the above chart the time includes the time for generating the list of folders and files, computing the hash for each file, comparing with the stored hash, and then check for missing files.
