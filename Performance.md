@@ -20,3 +20,9 @@ Each month I run File Verification against the files to ensure they have not bee
 | 6,526,386,176 | 2,628 | 2,483,404 | 38 | 173,168,812 |
 
 In the above table, File Verification is run using 12 threads.
+
+The above average read speed is deceiving. While the runs are executed, the true read speed (as seen in the Windows Task Manager) is about 300-350 MB/s from the mirrored hard drives.
+
+For larger files, such as videos, the actual read speed can range from 375-410 MB/s.
+
+In the above chart I took the total size in bytes and divided by the time. The time includes the time for generating the list of folders and files, computing the hash for each file, comparing with the stored hash, and then check for missing files.
