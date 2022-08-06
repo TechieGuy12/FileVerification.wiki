@@ -4,7 +4,7 @@ If you are looking for a clue as to the performance of File Verificaiton, I will
 
 The specs for my system are as follows:
 
-- **Processor:** i5-3470 @ 3.20 GHz
+- **Processor:** i5-3470 @ 3.20 GHz (4 cores, 4 threads)
 - **Memory:** 12 GB
 - **Operating System:** Windows 10 Pro
 - **Hard Drives:** 2 x 8 TB WD Gold
